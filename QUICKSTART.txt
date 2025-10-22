@@ -1,0 +1,121 @@
+═══════════════════════════════════════════════════════════════
+        🏥 ADVANCED HEALTHCARE WITH AI - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════
+
+⚡ GETTING STARTED IN 5 MINUTES
+
+STEP 1: SET UP ENVIRONMENT VARIABLES
+────────────────────────────────────────────────────────────────
+1. Create a file named ".env.local" in the my-app folder
+2. Add these lines (replace with your actual credentials):
+
+MONGODB_URI=mongodb://localhost:27017/advanced-healthcare
+JWT_SECRET=change-this-to-a-random-secret-key
+NEXT_PUBLIC_ZEGO_APP_ID=your-zego-app-id-here
+NEXT_PUBLIC_ZEGO_SERVER_SECRET=your-zego-server-secret-here
+
+📌 Where to get credentials:
+   • MongoDB: Install locally OR use MongoDB Atlas (free)
+     → https://www.mongodb.com/cloud/atlas
+   
+   • ZegoCloud: Sign up for free video calling
+     → https://console.zegocloud.com/
+
+
+STEP 2: INSTALL MONGODB (if using locally)
+────────────────────────────────────────────────────────────────
+Windows: 
+  → Download from https://www.mongodb.com/try/download/community
+  → Run: net start MongoDB
+
+Mac: 
+  → brew install mongodb-community
+  → brew services start mongodb-community
+
+Linux: 
+  → sudo apt-get install mongodb
+  → sudo systemctl start mongod
+
+
+STEP 3: RUN THE APPLICATION
+────────────────────────────────────────────────────────────────
+Open terminal in the "my-app" folder and run:
+
+npm run dev
+
+The app will open at: http://localhost:3000
+
+
+STEP 4: SEED SAMPLE DOCTORS (Optional but recommended)
+────────────────────────────────────────────────────────────────
+After the app is running, visit in your browser:
+http://localhost:3000/api/doctors
+
+This will create 8 sample doctors in your database.
+
+
+═══════════════════════════════════════════════════════════════
+                        🎉 YOU'RE ALL SET!
+═══════════════════════════════════════════════════════════════
+
+📖 HOW TO USE THE APP:
+
+1. REGISTER
+   → Click "Get Started Free" on homepage
+   → Enter username, email, password
+   → You'll be logged in automatically
+
+2. ANALYZE SYMPTOMS
+   → On dashboard, click common symptoms or type your own
+   → Add temperature (optional)
+   → Enter how many days you've had symptoms
+   → Click "Analyze Symptoms with AI"
+
+3. VIEW RESULTS
+   → See disease predictions with confidence scores
+   → Read descriptions and precautions
+   → View alternative possibilities
+
+4. CONSULT DOCTORS
+   → Click "Consult a Doctor"
+   → Browse or search for specialists
+   → Filter by specialization
+   → Start video call, phone call, or email
+
+═══════════════════════════════════════════════════════════════
+
+⚠️  TROUBLESHOOTING
+
+Problem: "Cannot connect to MongoDB"
+Solution: Make sure MongoDB is running
+  → Windows: net start MongoDB
+  → Mac/Linux: sudo systemctl start mongod
+
+Problem: "Video call not working"
+Solution: 
+  • Check ZegoCloud credentials in .env.local
+  • Make sure you're using NEXT_PUBLIC_ prefix
+  • Allow camera/microphone permissions in browser
+
+Problem: Build errors
+Solution: 
+  • Delete .next folder
+  • Delete node_modules folder
+  • Run: npm install
+  • Run: npm run dev
+
+═══════════════════════════════════════════════════════════════
+
+📚 NEED MORE HELP?
+
+• Full setup guide: See SETUP.md
+• Project details: See README.md
+• Check console for error messages
+
+═══════════════════════════════════════════════════════════════
+
+🔒 IMPORTANT: This is a demonstration app. Always consult real 
+   medical professionals for health concerns!
+
+═══════════════════════════════════════════════════════════════
+
