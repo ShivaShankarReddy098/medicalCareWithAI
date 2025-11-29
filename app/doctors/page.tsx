@@ -15,6 +15,7 @@ import {
   Search,
 } from "lucide-react";
 import { useRouter } from "next/navigation";
+import Link from "next/link";
 
 interface Doctor {
   _id: string;
@@ -280,9 +281,16 @@ function DoctorCard({
 
       {/* Action Buttons */}
       <div className="space-y-2">
+        <Link
+          href={`/appointments/book?doctorId=${doctor._id}`}
+          className="w-full flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-medium"
+        >
+          <Calendar className="h-5 w-5" />
+          Book Appointment
+        </Link>
         <button
           onClick={() => onVideoCall(doctor)}
-          className="w-full flex items-center justify-center gap-2 px-4 py-3 bg-gradient-to-r from-indigo-600 to-purple-600 text-white rounded-lg hover:from-indigo-700 hover:to-purple-700 transition-all font-medium"
+          className="w-full flex items-center justify-center gap-2 px-4 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-all font-medium"
         >
           <Video className="h-5 w-5" />
           Start Video Call

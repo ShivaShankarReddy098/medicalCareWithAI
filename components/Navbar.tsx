@@ -9,6 +9,9 @@ import {
   User,
   Stethoscope,
   LayoutDashboard,
+  MapPin,
+  Calendar,
+  FileText,
 } from "lucide-react";
 
 export default function Navbar() {
@@ -54,6 +57,39 @@ export default function Navbar() {
               >
                 <Stethoscope className="h-5 w-5" />
                 <span>Doctors</span>
+              </Link>
+              <Link
+                href="/map"
+                className={`flex items-center space-x-2 px-3 py-2 rounded-lg transition-colors ${
+                  isActive("/map")
+                    ? "bg-indigo-50 text-indigo-600"
+                    : "text-gray-600 hover:bg-gray-100"
+                }`}
+              >
+                <MapPin className="h-5 w-5" />
+                <span>Map</span>
+              </Link>
+              <Link
+                href="/appointments"
+                className={`flex items-center space-x-2 px-3 py-2 rounded-lg transition-colors ${
+                  isActive("/appointments")
+                    ? "bg-indigo-50 text-indigo-600"
+                    : "text-gray-600 hover:bg-gray-100"
+                }`}
+              >
+                <Calendar className="h-5 w-5" />
+                <span>Appointments</span>
+              </Link>
+              <Link
+                href="/health-records"
+                className={`flex items-center space-x-2 px-3 py-2 rounded-lg transition-colors ${
+                  isActive("/health-records")
+                    ? "bg-indigo-50 text-indigo-600"
+                    : "text-gray-600 hover:bg-gray-100"
+                }`}
+              >
+                <FileText className="h-5 w-5" />
+                <span>Health Records</span>
               </Link>
             </div>
           </div>

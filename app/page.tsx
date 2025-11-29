@@ -10,6 +10,7 @@ import {
   Clock,
 } from "lucide-react";
 import Navbar from "@/components/Navbar";
+import Chatbot from "@/components/Chatbot";
 
 export default function Home() {
   return (
@@ -159,6 +160,9 @@ export default function Home() {
           </p>
         </div>
       </footer>
+
+      {/* Chatbot */}
+      <Chatbot />
     </div>
   );
 }
